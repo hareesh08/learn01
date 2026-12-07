@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "input": {
+    "nums": [
+      2,
+      7,
+      11,
+      15
+    ],
+    "target": 9
+  },
+  "steps": [
+    {
+      "marker": "init",
+      "state": {
+        "l": 0,
+        "r": 0,
+        "target": 9
+      },
+      "narration": "Initialize empty hash map."
+    },
+    {
+      "marker": "check_pair",
+      "state": {
+        "l": 0,
+        "r": 0,
+        "sum": 2,
+        "target": 9
+      },
+      "narration": "Need complement 7 for nums[0] = 2."
+    },
+    {
+      "marker": "store_seen",
+      "state": {
+        "l": 0,
+        "r": 0,
+        "target": 9
+      },
+      "narration": "Store 2 -> 0 in map."
+    },
+    {
+      "marker": "check_pair",
+      "state": {
+        "l": 1,
+        "r": 1,
+        "sum": 7,
+        "target": 9
+      },
+      "narration": "Need complement 2 for nums[1] = 7."
+    },
+    {
+      "marker": "done",
+      "state": {
+        "l": 0,
+        "r": 1,
+        "sum": 9,
+        "target": 9,
+        "found": true
+      },
+      "highlight": {
+        "indices": [
+          0,
+          1
+        ],
+        "tone": "green"
+      },
+      "narration": "Complement 2 found at 0! Return [0, 1]."
+    }
+  ]
+}

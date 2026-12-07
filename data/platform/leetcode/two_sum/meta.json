@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "kind": "problem",
+  "id": "two_sum",
+  "title": "Two Sum",
+  "subtitle": "LeetCode #1 · Array & Hash Map / Two Pointers",
+  "difficulty": "easy",
+  "tags": ["array", "hash_map", "two_pointer"],
+  "approaches": [
+    {
+      "id": "brute_force",
+      "label": "Brute Force",
+      "complexity": { "time": "O(n²)", "space": "O(1)" },
+      "files": {
+        "python": "brute_force.py",
+        "java": "brute_force.java",
+        "cpp": "brute_force.cpp"
+      },
+      "trace": "steps/brute_force.json"
+    },
+    {
+      "id": "optimized",
+      "label": "Sorted Two Pointers",
+      "complexity": { "time": "O(n log n)", "space": "O(n)" },
+      "files": {
+        "python": "optimized.py",
+        "java": "optimized.java",
+        "cpp": "optimized.cpp"
+      },
+      "trace": "steps/optimized.json"
+    },
+    {
+      "id": "optimal",
+      "label": "Optimal (Hash Map)",
+      "complexity": { "time": "O(n)", "space": "O(n)" },
+      "files": {
+        "python": "optimal.py",
+        "java": "optimal.java",
+        "cpp": "optimal.cpp"
+      },
+      "trace": "steps/optimal.json"
+    }
+  ],
+  "docs": {
+    "problem": "problem.md"
+  },
+  "visualizer": {
+    "type": "array_pointers",
+    "config": { "pointerLabels": ["L", "R"] }
+  },
+  "ui": {
+    "tabs": ["problem", "approaches"],
+    "defaultLanguage": "python",
+    "controls": {
+      "speed": { "min": 0.25, "max": 4, "step": 0.25, "default": 1 },
+      "inputs": [
+        { "id": "nums", "type": "int_array", "label": "Numbers", "default": [2, 7, 11, 15], "maxLen": 20 },
+        { "id": "target", "type": "int", "label": "Target", "default": 9 }
+      ]
+    }
+  }
+}

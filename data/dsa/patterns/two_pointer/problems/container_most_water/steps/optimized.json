@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "input": {
+    "height": [
+      1,
+      8,
+      6,
+      2,
+      5,
+      4,
+      8,
+      3,
+      7
+    ]
+  },
+  "steps": [
+    {
+      "marker": "init",
+      "state": {
+        "l": 0,
+        "r": 8,
+        "best": 0
+      },
+      "narration": "Start pointers at both ends."
+    },
+    {
+      "marker": "calc_area",
+      "state": {
+        "l": 0,
+        "r": 8,
+        "area": 8,
+        "best": 0
+      },
+      "highlight": {
+        "bars": [
+          0,
+          8
+        ],
+        "tone": "blue"
+      },
+      "narration": "Area between 0 and 8 is 8 (limiting height 1)."
+    },
+    {
+      "marker": "update_best",
+      "state": {
+        "l": 0,
+        "r": 8,
+        "area": 8,
+        "best": 8
+      },
+      "highlight": {
+        "bars": [
+          0,
+          8
+        ],
+        "tone": "green"
+      },
+      "narration": "New best area = 8."
+    },
+    {
+      "marker": "move_left",
+      "state": {
+        "l": 1,
+        "r": 8,
+        "best": 8
+      },
+      "narration": "Skip left bar <= 1; l -> 1."
+    },
+    {
+      "marker": "calc_area",
+      "state": {
+        "l": 1,
+        "r": 8,
+        "area": 49,
+        "best": 8
+      },
+      "highlight": {
+        "bars": [
+          1,
+          8
+        ],
+        "tone": "blue"
+      },
+      "narration": "Area between 1 and 8 is 49 (limiting height 7)."
+    },
+    {
+      "marker": "update_best",
+      "state": {
+        "l": 1,
+        "r": 8,
+        "area": 49,
+        "best": 49
+      },
+      "highlight": {
+        "bars": [
+          1,
+          8
+        ],
+        "tone": "green"
+      },
+      "narration": "New best area = 49."
+    },
+    {
+      "marker": "move_right",
+      "state": {
+        "l": 1,
+        "r": 7,
+        "best": 49
+      },
+      "narration": "Skip right bar <= 7; r -> 7."
+    },
+    {
+      "marker": "move_right",
+      "state": {
+        "l": 1,
+        "r": 6,
+        "best": 49
+      },
+      "narration": "Skip right bar <= 7; r -> 6."
+    },
+    {
+      "marker": "calc_area",
+      "state": {
+        "l": 1,
+        "r": 6,
+        "area": 40,
+        "best": 49
+      },
+      "highlight": {
+        "bars": [
+          1,
+          6
+        ],
+        "tone": "blue"
+      },
+      "narration": "Area between 1 and 6 is 40 (limiting height 8)."
+    },
+    {
+      "marker": "move_left",
+      "state": {
+        "l": 2,
+        "r": 6,
+        "best": 49
+      },
+      "narration": "Skip left bar <= 8; l -> 2."
+    },
+    {
+      "marker": "move_left",
+      "state": {
+        "l": 3,
+        "r": 6,
+        "best": 49
+      },
+      "narration": "Skip left bar <= 8; l -> 3."
+    },
+    {
+      "marker": "move_left",
+      "state": {
+        "l": 4,
+        "r": 6,
+        "best": 49
+      },
+      "narration": "Skip left bar <= 8; l -> 4."
+    },
+    {
+      "marker": "move_left",
+      "state": {
+        "l": 5,
+        "r": 6,
+        "best": 49
+      },
+      "narration": "Skip left bar <= 8; l -> 5."
+    },
+    {
+      "marker": "move_left",
+      "state": {
+        "l": 6,
+        "r": 6,
+        "best": 49
+      },
+      "narration": "Skip left bar <= 8; l -> 6."
+    },
+    {
+      "marker": "done",
+      "state": {
+        "l": 6,
+        "r": 6,
+        "best": 49
+      },
+      "narration": "Done. Maximum area = 49."
+    }
+  ]
+}

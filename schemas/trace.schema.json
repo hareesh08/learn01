@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learn01.local/schemas/trace.schema.json",
+  "title": "Step Trace",
+  "type": "object",
+  "required": ["schema_version", "input", "steps"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "input": { "type": "object" },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["marker", "state"],
+        "properties": {
+          "marker": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "state": { "type": "object" },
+          "highlight": {
+            "type": "object",
+            "properties": {
+              "bars": { "type": "array", "items": { "type": "integer", "minimum": 0 } },
+              "indices": { "type": "array", "items": { "type": "integer", "minimum": 0 } },
+              "tone": {
+                "type": "string",
+                "enum": ["yellow", "red", "green", "blue", "purple", "orange"]
+              }
+            },
+            "additionalProperties": true
+          },
+          "narration": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

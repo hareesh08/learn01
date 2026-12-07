@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learn01.local/schemas/meta.schema.json",
+  "title": "Content Meta",
+  "type": "object",
+  "required": ["schema_version", "kind", "id", "title"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "kind": { "type": "string", "enum": ["pattern", "problem", "concept", "hld", "lld", "sql"] },
+    "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "title": { "type": "string", "minLength": 1 },
+    "subtitle": { "type": "string" },
+    "summary": { "type": "string" },
+    "order": { "type": "integer", "minimum": 0 },
+    "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9_]+$" }
+    },
+    "children": { "type": "string" },
+    "approaches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "complexity", "files", "trace"],
+        "properties": {
+          "id": { "type": "string", "enum": ["brute_force", "optimized", "optimal"] },
+          "label": { "type": "string", "minLength": 1 },
+          "complexity": {
+            "type": "object",
+            "required": ["time", "space"],
+            "properties": {
+              "time": { "type": "string", "minLength": 1 },
+              "space": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          },
+          "files": {
+            "type": "object",
+            "properties": {
+              "python": { "type": "string" },
+              "java": { "type": "string" },
+              "cpp": { "type": "string" }
+            },
+            "additionalProperties": false
+          },
+          "trace": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "docs": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "facts": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "visualizer": {
+      "type": "object",
+      "required": ["type", "config"],
+      "properties": {
+        "type": { "type": "string", "enum": ["water_tank", "array_pointers"] },
+        "config": { "type": "object" }
+      },
+      "additionalProperties": false
+    },
+    "ui": {
+      "type": "object",
+      "properties": {
+        "tabs": { "type": "array", "items": { "type": "string" } },
+        "defaultLanguage": { "type": "string", "enum": ["python", "java", "cpp"] },
+        "controls": { "type": "object" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "input": {
+    "nums": [
+      2,
+      7,
+      11,
+      15
+    ],
+    "target": 9
+  },
+  "steps": [
+    {
+      "marker": "init",
+      "state": {
+        "l": 0,
+        "r": 1,
+        "target": 9
+      },
+      "narration": "Search pairs summing to 9."
+    },
+    {
+      "marker": "check_pair",
+      "state": {
+        "l": 0,
+        "r": 1,
+        "sum": 9,
+        "target": 9
+      },
+      "narration": "Check nums[0] + nums[1] = 9."
+    },
+    {
+      "marker": "done",
+      "state": {
+        "l": 0,
+        "r": 1,
+        "sum": 9,
+        "target": 9,
+        "found": true
+      },
+      "highlight": {
+        "indices": [
+          0,
+          1
+        ],
+        "tone": "green"
+      },
+      "narration": "Found [0, 1]."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+:root {
+  --bg: #FFFFFF;
+  --fg: #000000;
+  --surface: #F5F5F5;
+  --surface-alt: #EBEBEB;
+  --border: #D4D4D4;
+  --muted: #525252;
+
+  /* Deeper indicator accents for WCAG AA (>= 4.5:1) against #FFFFFF */
+  --accent-yellow: #8A5A00;
+  --accent-yellow-soft: rgba(138, 90, 0, 0.12);
+  --accent-red: #B91C1C;
+  --accent-red-soft: rgba(185, 28, 28, 0.12);
+  --accent-green: #15803D;
+  --accent-green-soft: rgba(21, 128, 61, 0.12);
+  --accent-blue: #1D4ED8;
+  --accent-blue-soft: rgba(29, 78, 216, 0.12);
+  --accent-purple: #6D28D9;
+  --accent-purple-soft: rgba(109, 40, 217, 0.12);
+  --accent-orange: #C2410C;
+  --accent-orange-soft: rgba(194, 65, 12, 0.12);
+}
+
+.dark {
+  --bg: #000000;
+  --fg: #FFFFFF;
+  --surface: #0A0A0A;
+  --surface-alt: #141414;
+  --border: #262626;
+  --muted: #A3A3A3;
+
+  /* Vivid indicator accents for WCAG AA (>= 4.5:1) against #000000 */
+  --accent-yellow: #FACC15;
+  --accent-yellow-soft: rgba(250, 204, 21, 0.16);
+  --accent-red: #F87171;
+  --accent-red-soft: rgba(248, 113, 113, 0.16);
+  --accent-green: #4ADE80;
+  --accent-green-soft: rgba(74, 222, 128, 0.16);
+  --accent-blue: #60A5FA;
+  --accent-blue-soft: rgba(96, 165, 250, 0.16);
+  --accent-purple: #C084FC;
+  --accent-purple-soft: rgba(192, 132, 252, 0.16);
+  --accent-orange: #FB923C;
+  --accent-orange-soft: rgba(251, 146, 60, 0.16);
+}

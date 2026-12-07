@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "kind": "problem",
+  "id": "container_most_water",
+  "title": "Container With Most Water",
+  "subtitle": "Interactive Graphical Studio · Two Pointers",
+  "difficulty": "medium",
+  "tags": ["two_pointer", "greedy", "array"],
+  "approaches": [
+    {
+      "id": "brute_force",
+      "label": "Brute Force",
+      "complexity": { "time": "O(n²)", "space": "O(1)" },
+      "files": {
+        "python": "brute_force.py",
+        "java": "brute_force.java",
+        "cpp": "brute_force.cpp"
+      },
+      "trace": "steps/brute_force.json"
+    },
+    {
+      "id": "optimized",
+      "label": "Optimized (Skip Shorter)",
+      "complexity": { "time": "O(n)", "space": "O(1)" },
+      "files": {
+        "python": "optimized.py",
+        "java": "optimized.java",
+        "cpp": "optimized.cpp"
+      },
+      "trace": "steps/optimized.json"
+    },
+    {
+      "id": "optimal",
+      "label": "Optimal (Two Pointers)",
+      "complexity": { "time": "O(n)", "space": "O(1)" },
+      "files": {
+        "python": "optimal.py",
+        "java": "optimal.java",
+        "cpp": "optimal.cpp"
+      },
+      "trace": "steps/optimal.json"
+    }
+  ],
+  "docs": {
+    "problem": "problem.md",
+    "concepts": "../../concepts.md",
+    "diagrams": "../../diagrams.mmd"
+  },
+  "facts": {
+    "python": "../../facts/python.md",
+    "java": "../../facts/java.md",
+    "cpp": "../../facts/cpp.md",
+    "when_to_use": "../../facts/when_to_use.md"
+  },
+  "visualizer": {
+    "type": "water_tank",
+    "config": { "maxBars": 20, "showArea": true, "pointerLabels": ["L", "R"] }
+  },
+  "ui": {
+    "tabs": ["problem", "approaches", "facts", "diagram"],
+    "defaultLanguage": "python",
+    "controls": {
+      "speed": { "min": 0.25, "max": 4, "step": 0.25, "default": 1 },
+      "inputs": [
+        {
+          "id": "height",
+          "type": "int_array",
+          "label": "Heights",
+          "default": [1, 8, 6, 2, 5, 4, 8, 3, 7],
+          "maxLen": 20
+        }
+      ]
+    }
+  }
+}

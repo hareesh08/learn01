@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "pattern",
+  "id": "two_pointer",
+  "title": "Two Pointers",
+  "summary": "Maintain two indices moving in a coordinated way to reduce O(n²) pair searches to O(n).",
+  "order": 1,
+  "children": "problems/",
+  "docs": {
+    "concepts": "concepts.md",
+    "diagrams": "diagrams.mmd"
+  },
+  "facts": {
+    "python": "facts/python.md",
+    "java": "facts/java.md",
+    "cpp": "facts/cpp.md",
+    "when_to_use": "facts/when_to_use.md"
+  },
+  "ui": {
+    "tabs": ["concepts", "diagram", "facts"]
+  }
+}

@@ -1,0 +1,22 @@
+%% title: Converging Two-Pointer Decision Flow
+flowchart TD
+    S["Start: l = 0, r = n - 1, best = 0"] --> C{"l < r ?"}
+    C -- No --> D["Return best"]
+    C -- Yes --> A["Compute area = min(h[l], h[r]) * (r - l)"]
+    A --> U["best = max(best, area)"]
+    U --> M{"h[l] < h[r] ?"}
+    M -- Yes --> ML["l = l + 1"]
+    M -- No --> MR["r = r - 1"]
+    ML --> C
+    MR --> C
+---
+%% title: Pointer State Transitions
+stateDiagram-v2
+    [*] --> Init
+    Init --> Evaluate : l < r
+    Evaluate --> MoveLeft : h[l] < h[r]
+    Evaluate --> MoveRight : h[l] >= h[r]
+    MoveLeft --> Evaluate : l < r
+    MoveRight --> Evaluate : l < r
+    Evaluate --> Done : l == r
+    Done --> [*]
